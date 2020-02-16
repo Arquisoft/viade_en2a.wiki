@@ -1,4 +1,3 @@
-# Minute 1
 3/2/2020 - 12:24
 
 We have decided to use React Native.

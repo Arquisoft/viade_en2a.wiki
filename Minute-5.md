@@ -5,7 +5,7 @@
 2. Create mock ups for the different views.
 3. Visualize routes on a map and save them to a pod.
 
-## Separación de tareas:
+## Task division:
 
 ### Carlos
 * Add a map demo
